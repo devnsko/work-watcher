@@ -1,0 +1,10 @@
+name = "y-freelanse-watcher"
+main = "src/index.js"
+compatibility_date = "2025-04-17"
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[[kv_namespaces]]
+binding = "YKV"
+id = "7ff51a4aedbe4290a56fecdcddb8a9c3"
